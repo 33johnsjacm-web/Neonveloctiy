@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+    <title>Neonvelocity</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="topbar">
+        <div class="brand">NEON<span>VELOCITY</span></div>
+        <div class="stats">
+          <div><small>SCORE</small><strong id="score">000000</strong></div>
+          <div><small>BEST</small><strong id="best">000000</strong></div>
+        </div>
+      </header>
+
+      <section class="arena" id="arena">
+        <canvas id="game" aria-label="Neonvelocity arcade game"></canvas>
+        <div class="scanlines"></div>
+        <div class="overlay visible" id="overlay">
+          <p class="eyebrow">ARCADE RUN 01</p>
+          <h1 id="title">NEON<br />VELOCITY</h1>
+          <p class="subtitle" id="subtitle">Pilot the pulse. Dodge the grid.</p>
+          <button id="start" type="button">START RUN</button>
+          <p class="controls">START <b>1</b> / <b>ENTER</b> &nbsp;·&nbsp; MOVE <b>WASD</b> / <b>ARROWS</b> &nbsp;·&nbsp; BOOST <b>SHIFT</b></p>
+        </div>
+      </section>
+
+      <footer>
+        <span id="speed">SPEED 1.0x</span>
+        <div class="boost-meter"><i id="boost"></i></div>
+        <span id="status">SYSTEM READY</span>
+      </footer>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
